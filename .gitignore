@@ -1,0 +1,7 @@
+Results/
+Powertrain/figures/
+Powertrain/Powertrain_Test_Results.mat
+Dashboard/*_v2.mat
+*.asv
+slprj/
+*.slxc
